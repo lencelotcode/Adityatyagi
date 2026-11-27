@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+  <rect width="800" height="460" rx="10" fill="#0d0b14"/>
+  <rect x="1" y="1" width="798" height="458" rx="9" fill="none" stroke="#26203a" stroke-width="2"/>
+  <rect width="800" height="38" rx="10" fill="#14111e"/>
+  <circle cx="24" cy="19" r="5" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="5" fill="#ffbd2e"/>
+  <circle cx="60" cy="19" r="5" fill="#27c93f"/>
+  <text x="400" y="23" text-anchor="middle" fill="#8b82aa" font-family="monospace" font-size="12">university-of-hull — MSc Accounting &amp; Finance (Expected Oct 2027)</text>
+  <text x="36" y="76" fill="#a97bff" font-family="monospace" font-size="14">$ hull --degree "MSc Accounting &amp; Finance" --list-modules</text>
+  <rect x="36" y="102" width="350" height="320" rx="6" fill="#14111e" stroke="#26203a"/>
+  <text x="54" y="132" fill="#7ad9d0" font-family="monospace" font-size="12">CORE &amp; ELECTIVE MODULES</text>
+  <text x="54" y="164" fill="#e2dcf2" font-family="monospace" font-size="11.5">• Corporate Financial Management</text>
+  <text x="54" y="192" fill="#e2dcf2" font-family="monospace" font-size="11.5">• Accounting, Organisations &amp; Control</text>
+  <text x="54" y="220" fill="#e2dcf2" font-family="monospace" font-size="11.5">• Financial Decision Making</text>
+  <text x="54" y="248" fill="#e2dcf2" font-family="monospace" font-size="11.5">• Financial Markets &amp; FinTech</text>
+  <text x="54" y="276" fill="#e2dcf2" font-family="monospace" font-size="11.5">• Issues in Accounting &amp; Accountability</text>
+  <text x="54" y="304" fill="#e2dcf2" font-family="monospace" font-size="11.5">• Public Sector Finance</text>
+  <text x="54" y="332" fill="#e2dcf2" font-family="monospace" font-size="11.5">• Taxation and Accounting</text>
+  <text x="54" y="388" fill="#ff9ecb" font-family="monospace" font-size="11.5">★ MSc Dissertation Research Track</text>
+  <rect x="406" y="102" width="358" height="320" rx="6" fill="#14111e" stroke="#26203a"/>
+  <text x="424" y="132" fill="#8fb2ff" font-family="monospace" font-size="12">LEADERSHIP &amp; AVAILABILITY</text>
+  <text x="424" y="166" fill="#e2dcf2" font-family="monospace" font-size="12">Role: Course Representative (Volunteer)</text>
+  <text x="424" y="194" fill="#c7b8f0" font-family="monospace" font-size="11.5">Representing student peers at regular</text>
+  <text x="424" y="214" fill="#c7b8f0" font-family="monospace" font-size="11.5">student-staff forums in Hull.</text>
+  <line x1="424" y1="242" x2="744" y2="242" stroke="#26203a"/>
+  <text x="424" y="274" fill="#7ad9d0" font-family="monospace" font-size="12">UK RIGHT TO WORK</text>
+  <text x="424" y="302" fill="#e2dcf2" font-family="monospace" font-size="12">Term time : Up to 20 hours / week</text>
+  <text x="424" y="328" fill="#e2dcf2" font-family="monospace" font-size="12">Holidays  : Full-time availability</text>
+  <text x="424" y="354" fill="#a97bff" font-family="monospace" font-size="12">Location  : Hull HU6 7EL, UK</text>
+</svg>

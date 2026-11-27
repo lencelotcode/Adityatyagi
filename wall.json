@@ -1,0 +1,296 @@
+{
+ "files": [
+  {
+   "repo": "xero-reconciliation",
+   "path": "vendor_audit.py",
+   "sha": "audit2025",
+   "lang": "python",
+   "firstLine": 1,
+   "url": "/site/#xero-reconciliation",
+   "lines": [
+    "# Avadh Clubs Limited (Avadh Utopia) \u2014 Vendor Payment Reconciliation",
+    "from dataclasses import dataclass",
+    "from decimal import Decimal",
+    "",
+    "@dataclass",
+    "class LedgerVariance:",
+    "    vendor_total: Decimal",
+    "    recorded_total: Decimal",
+    "    status: str",
+    "",
+    "def reconcile_vendor_payments(vendor_list: list[Decimal], ledger: list[Decimal]) -> LedgerVariance:",
+    "    v_sum = sum(vendor_list, Decimal('0.00'))",
+    "    l_sum = sum(ledger, Decimal('0.00'))",
+    "    diff = v_sum - l_sum  # Traced INR 1,60,000 unrecorded payment",
+    "    status = 'MATCHED' if diff == 0 else f'VARIANCE_INR_{diff}'",
+    "    return LedgerVariance(v_sum, l_sum, status)"
+   ]
+  },
+  {
+   "repo": "xero-reconciliation",
+   "path": "xero_invoicing.js",
+   "sha": "xero2025",
+   "lang": "js",
+   "firstLine": 1,
+   "url": "/site/#xero-reconciliation",
+   "lines": [
+    "// Accounts Receivable \u2014 Xero Invoice Batch Verification (15-20 invoices)",
+    "export function verifyInvoiceBatch(invoices, deadline) {",
+    "  return invoices.map((inv) => {",
+    "    const balanced = inv.subtotal + inv.tax === inv.total;",
+    "    const onTime = inv.submittedAt <= deadline;",
+    "    return { id: inv.number, balanced, onTime, readyForApproval: balanced && onTime };",
+    "  });",
+    "}"
+   ]
+  },
+  {
+   "repo": "goldman-audit-risk",
+   "path": "audit_risk_check.py",
+   "sha": "gs2026",
+   "lang": "python",
+   "firstLine": 1,
+   "url": "/site/#goldman-audit-risk",
+   "lines": [
+    "# Goldman Sachs Virtual Experience Programme \u2014 Internal Audit & Risk",
+    "def assess_client_risk(profile: dict, exposure_limit: float) -> dict:",
+    "    leverage = profile['debt'] / max(profile['equity'], 1.0)",
+    "    collateral_ratio = profile['real_estate_value'] / max(profile['loan'], 1.0)",
+    "    flagged = leverage > exposure_limit or collateral_ratio < 1.25",
+    "    return {",
+    "        'client': profile['id'],",
+    "        'leverage': round(leverage, 2),",
+    "        'collateral_ratio': round(collateral_ratio, 2),",
+    "        'audit_review_required': flagged",
+    "    }"
+   ]
+  },
+  {
+   "repo": "ledger-reconciliation",
+   "path": "bank_customer_rec.js",
+   "sha": "ambaji2023",
+   "lang": "js",
+   "firstLine": 1,
+   "url": "/site/#ledger-reconciliation",
+   "lines": [
+    "// Shree Ambaji Traders \u2014 Customer Account & Bank Statement Tie-Out",
+    "export function matchBankEntries(bankRows, customerLedger) {",
+    "  const unmatched = [];",
+    "  for (const row of bankRows) {",
+    "    const match = customerLedger.find((c) => c.ref === row.ref && c.amount === row.amount);",
+    "    if (!match) unmatched.push({ ref: row.ref, amount: row.amount, note: 'Investigate' });",
+    "  }",
+    "  return { totalChecked: bankRows.length, discrepancies: unmatched };",
+    "}"
+   ]
+  },
+  {
+   "repo": "msc-accounting-finance",
+   "path": "hull_curriculum.py",
+   "sha": "hull2027",
+   "lang": "python",
+   "firstLine": 1,
+   "url": "/site/#msc-accounting-finance",
+   "lines": [
+    "# University of Hull \u2014 MSc Accounting & Finance (Expected Oct 2027)",
+    "MODULES = [",
+    "    'Corporate Financial Management',",
+    "    'Accounting, Organisations and Control',",
+    "    'Financial Decision Making',",
+    "    'Financial Markets and Financial Technologies',",
+    "    'Issues in Accounting and Accountability',",
+    "    'Public Sector Finance',",
+    "    'Taxation and Accounting',",
+    "]",
+    "ROLE = 'Course Representative (Volunteer)'",
+    "AVAILABILITY = {'term_time_hours': 20, 'holidays': 'full_time', 'location': 'Hull HU6 7EL'}"
+   ]
+  }
+ ],
+ "themes": [
+  {
+   "name": "blackmoney",
+   "light": false,
+   "source": "built-in palette",
+   "accent": "#e7c58a",
+   "bg": "#0b0b0a",
+   "fg": "#ebe6db",
+   "selection": "#e7c58a",
+   "selectionText": "#0b0b0a",
+   "kinds": {
+    "keyword": "#7fd1a0",
+    "string": "#e6c37a",
+    "number": "#f0885b",
+    "function": "#8fd0ee",
+    "type": "#c9a0e8",
+    "comment": "#7a766a",
+    "text": "#ebe6db",
+    "ident": "#cbe0c9",
+    "member": "#8fd0ee",
+    "punct": "#86837d"
+   },
+   "cursorline": "#11110f"
+  },
+  {
+   "name": "paper",
+   "light": true,
+   "source": "built-in palette",
+   "accent": "#b4532a",
+   "bg": "#f6f2e9",
+   "fg": "#1d1c1a",
+   "selection": "#b4532a",
+   "selectionText": "#f6f2e9",
+   "kinds": {
+    "keyword": "#2f6f4f",
+    "string": "#8a5a1a",
+    "number": "#b4532a",
+    "function": "#2c5d8a",
+    "type": "#5a4a8a",
+    "comment": "#8c887c",
+    "text": "#1d1c1a",
+    "ident": "#22352a",
+    "member": "#2c5d8a",
+    "punct": "#7f7c77"
+   },
+   "cursorline": "#ece8e0"
+  },
+  {
+   "name": "sora",
+   "light": false,
+   "source": "built-in palette",
+   "accent": "#4cc9f0",
+   "bg": "#0b1015",
+   "fg": "#d9e4ee",
+   "selection": "#4cc9f0",
+   "selectionText": "#0b1015",
+   "kinds": {
+    "keyword": "#4cc9f0",
+    "string": "#a9d6e5",
+    "number": "#ffa94d",
+    "function": "#9fb4ff",
+    "type": "#6ee7b7",
+    "comment": "#56687a",
+    "text": "#d9e4ee",
+    "ident": "#afdcef",
+    "member": "#9fb4ff",
+    "punct": "#7c858c"
+   },
+   "cursorline": "#111820"
+  },
+  {
+   "name": "circuit",
+   "light": false,
+   "source": "built-in palette",
+   "accent": "#3ddc84",
+   "bg": "#07110c",
+   "fg": "#d3f0dd",
+   "selection": "#3ddc84",
+   "selectionText": "#07110c",
+   "kinds": {
+    "keyword": "#3ddc84",
+    "string": "#ffd166",
+    "number": "#ff8f70",
+    "function": "#59c3f0",
+    "type": "#c792ea",
+    "comment": "#4d6b5a",
+    "text": "#d3f0dd",
+    "ident": "#a6eac2",
+    "member": "#59c3f0",
+    "punct": "#778c7f"
+   },
+   "cursorline": "#0b1a12"
+  },
+  {
+   "name": "amber",
+   "light": false,
+   "source": "built-in palette",
+   "accent": "#f7931a",
+   "bg": "#0e0c08",
+   "fg": "#f1e6cc",
+   "selection": "#f7931a",
+   "selectionText": "#0e0c08",
+   "kinds": {
+    "keyword": "#f7931a",
+    "string": "#e8d9a0",
+    "number": "#ff7a59",
+    "function": "#ffcf6b",
+    "type": "#9ad1d4",
+    "comment": "#7a6a4a",
+    "text": "#f1e6cc",
+    "ident": "#f3cd97",
+    "member": "#ffcf6b",
+    "punct": "#8b8474"
+   },
+   "cursorline": "#15120c"
+  },
+  {
+   "name": "indigo",
+   "light": false,
+   "source": "built-in palette",
+   "accent": "#a97bff",
+   "bg": "#0d0b14",
+   "fg": "#e2dcf2",
+   "selection": "#a97bff",
+   "selectionText": "#0d0b14",
+   "kinds": {
+    "keyword": "#a97bff",
+    "string": "#c7b8f0",
+    "number": "#ff9ecb",
+    "function": "#8fb2ff",
+    "type": "#7ad9d0",
+    "comment": "#665f80",
+    "text": "#e2dcf2",
+    "ident": "#d1bff6",
+    "member": "#8fb2ff",
+    "punct": "#827e8e"
+   },
+   "cursorline": "#14111e"
+  },
+  {
+   "name": "crimson",
+   "light": false,
+   "source": "built-in palette",
+   "accent": "#ff8f1f",
+   "bg": "#140a0a",
+   "fg": "#f4e3d0",
+   "selection": "#ff8f1f",
+   "selectionText": "#140a0a",
+   "kinds": {
+    "keyword": "#ff8f1f",
+    "string": "#e8c39e",
+    "number": "#ffd27a",
+    "function": "#7fd1c8",
+    "type": "#e08a96",
+    "comment": "#7a5a52",
+    "text": "#f4e3d0",
+    "ident": "#f7ca9b",
+    "member": "#7fd1c8",
+    "punct": "#8f8177"
+   },
+   "cursorline": "#1e0f0f"
+  },
+  {
+   "name": "slate",
+   "light": false,
+   "source": "built-in palette",
+   "accent": "#9aa5b1",
+   "bg": "#111214",
+   "fg": "#d6d8dc",
+   "selection": "#9aa5b1",
+   "selectionText": "#111214",
+   "kinds": {
+    "keyword": "#9ab0c4",
+    "string": "#b9c4b0",
+    "number": "#d3a37a",
+    "function": "#c4b8d6",
+    "type": "#a3c4c0",
+    "comment": "#666b73",
+    "text": "#d6d8dc",
+    "ident": "#c4ccd5",
+    "member": "#c4b8d6",
+    "punct": "#7d7f82"
+   },
+   "cursorline": "#1a1b1e"
+  }
+ ]
+}

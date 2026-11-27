@@ -1,0 +1,239 @@
+{
+  "identity": {
+    "name": "Aditya Tyagi",
+    "barTitle": "ADITYA TYAGI",
+    "terminalUser": "aditya",
+    "domain": "adityatyagi.uk",
+    "tagline": "accounting, finance, reconciliation, audit.",
+    "github": "",
+    "owner": "adityatyagi",
+    "storagePrefix": "aditya-portfolio"
+  },
+  "about": {
+    "bio": "Detail-oriented MSc Accounting & Finance student at the University of Hull and volunteer Course Representative with over a year of hands-on finance and accounts experience in Xero invoicing, billing, data entry, and customer and bank reconciliation.",
+    "extra": "Hull HU6 7EL, UK · Seeking part-time Accounts / Finance Assistant (up to 20 hrs/wk term time, full-time holidays)"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:work.adityatyagi@outlook.com"
+    },
+    {
+      "label": "Phone",
+      "url": "tel:+447721547258"
+    }
+  ],
+  "education": [
+    {
+      "when": "Expected Oct 2027",
+      "degree": "MSc Accounting & Finance",
+      "org": "University of Hull",
+      "where": "Hull, United Kingdom",
+      "modules": "Corporate Financial Management, Accounting, Organisations and Control, Financial Decision Making, Financial Markets and Financial Technologies, Issues in Accounting and Accountability, Public Sector Finance, Taxation and Accounting",
+      "details": "Building strong knowledge of corporate finance, financial decision-making, financial markets and taxation. Developing independent research, analysis and writing skills through the MSc dissertation, and gained additional responsibility and communication skills as Course Representative."
+    },
+    {
+      "when": "Oct 2024",
+      "degree": "BBA Marketing",
+      "org": "Bhagwan Mahavir University",
+      "where": "Surat, India",
+      "details": "Final grade: GPA 70%."
+    }
+  ],
+  "work": [
+    {
+      "when": "Nov 2026",
+      "category": "Finance Experience",
+      "title": "Virtual Experience Programme (Internal Audit and Risk)",
+      "org": "Goldman Sachs (via Forage)",
+      "where": "Remote",
+      "desc": "Completed practical tasks in the foundations of internal audit and risk assessment in global banking and markets; evaluated client profiles and real estate investments; applied audit and risk-assessment thinking to realistic reconciliation and record-checking scenarios."
+    },
+    {
+      "when": "Nov 2024 – Nov 2025",
+      "category": "Finance Experience",
+      "title": "Finance & Accounts Trainee",
+      "org": "Avadh Clubs Limited (Avadh Utopia)",
+      "where": "Surat, India",
+      "desc": "Issued 15-20 invoices in Xero ahead of deadlines, recorded daily financial transactions, traced and corrected a ₹1,60,000 vendor payment mismatch with team lead approval, and supported the finance team with daily administrative tasks."
+    },
+    {
+      "when": "Jun 2023 – Sep 2023",
+      "category": "Finance Experience",
+      "title": "Finance Intern",
+      "org": "Shree Ambaji Traders (textile trading company)",
+      "where": "Surat, India",
+      "desc": "Reconciled customer accounts and bank records to ensure accuracy, maintained and organised business and financial data, and structured operational data for clearer reporting and documentation."
+    },
+    {
+      "when": "Oct 2026 – Present",
+      "category": "Other Experience",
+      "title": "Line Operator",
+      "org": "Cranswick",
+      "where": "Hull, UK",
+      "desc": "Work as part of a production line team in a fast-paced food manufacturing environment, consistently following food safety, hygiene, and health and safety procedures while balancing work with MSc studies."
+    },
+    {
+      "when": "Ongoing",
+      "category": "Other Experience",
+      "title": "Course Representative, MSc in Accounting and Finance (Volunteer)",
+      "org": "University of Hull",
+      "where": "Hull, UK",
+      "desc": "Gather feedback and represent students' views at student-staff forums, share accurate and transparent updates between academic staff and peers, and collaborate with staff and fellow reps to resolve issues."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Xero & Vendor Audit",
+      "slug": "xero-reconciliation",
+      "tag": "Finance · Avadh Clubs",
+      "org": "Avadh Clubs Limited (Avadh Utopia)",
+      "period": "Nov 2024 – Nov 2025",
+      "role": "Finance & Accounts Trainee",
+      "outcome": "Resolved ₹1,60,000 mismatch",
+      "desc": "Issued 15-20 invoices in Xero ahead of deadlines and traced a ₹1,60,000 vendor payment discrepancy.",
+      "long": "Managed accounts receivable invoicing in Xero for the Finance & Accounts department at Avadh Utopia, a luxury lifestyle club and hotel chain in Gujarat. Recorded daily financial transactions, identified a ₹1,60,000 mismatch between the vendor payment list and accounting records, traced it to an unrecorded system payment, posted the correction, and obtained team lead approval.",
+      "shots": [
+        "shots/xero-reconciliation.svg"
+      ],
+      "stack": [
+        "Xero",
+        "Accounts Receivable",
+        "Vendor Reconciliation",
+        "Microsoft Excel"
+      ]
+    },
+    {
+      "name": "Internal Audit & Risk",
+      "slug": "goldman-audit-risk",
+      "tag": "Audit · Goldman Sachs",
+      "org": "Goldman Sachs (via Forage)",
+      "period": "Nov 2026",
+      "role": "Virtual Experience Programme",
+      "outcome": "Audit & risk assessment",
+      "desc": "Completed practical tasks in internal audit foundations and risk evaluation across global banking and markets.",
+      "long": "Completed the Goldman Sachs Internal Audit and Risk Virtual Experience Programme via Forage. Evaluated client risk profiles and real estate investments, extending hands-on reconciliation and record-checking discipline into structured audit and risk-assessment workflows.",
+      "shots": [
+        "shots/goldman-audit-risk.svg"
+      ],
+      "stack": [
+        "Internal Audit",
+        "Risk Assessment",
+        "Client Profiles",
+        "Real Estate Analysis"
+      ]
+    },
+    {
+      "name": "Customer & Bank Rec",
+      "slug": "ledger-reconciliation",
+      "tag": "Accounts · Shree Ambaji",
+      "org": "Shree Ambaji Traders",
+      "period": "Jun 2023 – Sep 2023",
+      "role": "Finance Intern",
+      "outcome": "100% ledger tie-out",
+      "desc": "Reconciled customer accounts and bank records for a textile trading company and structured operational reporting.",
+      "long": "Worked with the accounts function at Shree Ambaji Traders in Surat, India. Reconciled customer accounts against bank records to verify financial accuracy, maintained organised business and financial records, and structured operational data for clearer management reporting.",
+      "shots": [
+        "shots/ledger-reconciliation.svg"
+      ],
+      "stack": [
+        "Bank Reconciliation",
+        "Customer Ledgers",
+        "Data Entry",
+        "Financial Reporting"
+      ]
+    },
+    {
+      "name": "MSc Accounting & Finance",
+      "slug": "msc-accounting-finance",
+      "tag": "Education · University of Hull",
+      "org": "University of Hull",
+      "period": "Expected Oct 2027",
+      "role": "Postgraduate Student & Course Rep",
+      "outcome": "Corporate Finance & FinTech",
+      "desc": "MSc curriculum covering corporate financial management, taxation, financial markets, fintech, and dissertation research.",
+      "long": "Modules studied: Corporate Financial Management, Accounting Organisations and Control, Financial Decision Making, Financial Markets and Financial Technologies, Issues in Accounting and Accountability, Public Sector Finance, and Taxation and Accounting. Building independent research, analysis, and academic writing through the MSc dissertation while serving as Course Representative.",
+      "shots": [
+        "shots/msc-curriculum.svg"
+      ],
+      "stack": [
+        "Corporate Finance",
+        "Taxation",
+        "Financial Markets",
+        "FinTech"
+      ]
+    },
+    {
+      "name": "BBA Marketing",
+      "slug": "bba-marketing",
+      "tag": "Education · BMU Surat",
+      "org": "Bhagwan Mahavir University",
+      "period": "Oct 2024",
+      "role": "Undergraduate Degree",
+      "outcome": "Final grade: GPA 70%",
+      "desc": "Bachelor of Business Administration in Marketing completed in Surat, India with a 70% GPA.",
+      "long": "Completed the BBA Marketing degree at Bhagwan Mahavir University, Surat, India in October 2024 with a final grade of GPA 70%, building business and commercial foundations ahead of postgraduate Accounting & Finance study.",
+      "more": true,
+      "shots": [
+        "shots/bba-marketing.svg"
+      ],
+      "stack": [
+        "Business Administration",
+        "Marketing",
+        "Commercial Analysis"
+      ]
+    },
+    {
+      "name": "Course Representative",
+      "slug": "course-representative",
+      "tag": "Leadership · Hull",
+      "org": "University of Hull",
+      "period": "Ongoing",
+      "role": "Volunteer Course Rep",
+      "outcome": "Student-staff liaison",
+      "desc": "Representing MSc Accounting & Finance students in student-staff forums and sharing clear academic updates.",
+      "long": "Gather student feedback across the MSc Accounting & Finance cohort, present key points concisely at student-staff forums, collaborate with academic staff and fellow course representatives to resolve issues, and communicate transparent updates back to peers.",
+      "more": true,
+      "shots": [
+        "shots/course-rep.svg"
+      ],
+      "stack": [
+        "Communication",
+        "Stakeholder Liaison",
+        "Leadership"
+      ]
+    },
+    {
+      "name": "Cranswick Operations",
+      "slug": "cranswick-operations",
+      "tag": "Work · Hull UK",
+      "org": "Cranswick",
+      "period": "Oct 2026 – Present",
+      "role": "Line Operator",
+      "outcome": "Term-time reliability",
+      "desc": "Part-time production line role in Hull balancing target-driven teamwork and strict compliance with MSc studies.",
+      "long": "Work within a fast-paced food manufacturing team in Hull to hit production targets while strictly following food safety, hygiene, and health and safety procedures alongside full-time postgraduate studies.",
+      "more": true,
+      "shots": [
+        "shots/cranswick-ops.svg"
+      ],
+      "stack": [
+        "Teamwork",
+        "Health & Safety",
+        "Time Management"
+      ]
+    }
+  ],
+  "talks": [],
+  "wallRepos": [],
+  "siteStack": [
+    {
+      "name": "Vanilla JS",
+      "via": "zero-build frontend"
+    },
+    {
+      "name": "Canvas 2D",
+      "via": "interactive code wall & tree"
+    }
+  ]
+}

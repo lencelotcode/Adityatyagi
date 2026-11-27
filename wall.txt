@@ -1,0 +1,56 @@
+# Avadh Clubs Limited (Avadh Utopia) — Vendor Payment Reconciliation
+from dataclasses import dataclass
+from decimal import Decimal
+
+@dataclass
+class LedgerVariance:
+    vendor_total: Decimal
+    recorded_total: Decimal
+    status: str
+
+def reconcile_vendor_payments(vendor_list: list[Decimal], ledger: list[Decimal]) -> LedgerVariance:
+    v_sum = sum(vendor_list, Decimal('0.00'))
+    l_sum = sum(ledger, Decimal('0.00'))
+    diff = v_sum - l_sum  # Traced INR 1,60,000 unrecorded payment
+    status = 'MATCHED' if diff == 0 else f'VARIANCE_INR_{diff}'
+    return LedgerVariance(v_sum, l_sum, status)
+// Accounts Receivable — Xero Invoice Batch Verification (15-20 invoices)
+export function verifyInvoiceBatch(invoices, deadline) {
+  return invoices.map((inv) => {
+    const balanced = inv.subtotal + inv.tax === inv.total;
+    const onTime = inv.submittedAt <= deadline;
+    return { id: inv.number, balanced, onTime, readyForApproval: balanced && onTime };
+  });
+}
+# Goldman Sachs Virtual Experience Programme — Internal Audit & Risk
+def assess_client_risk(profile: dict, exposure_limit: float) -> dict:
+    leverage = profile['debt'] / max(profile['equity'], 1.0)
+    collateral_ratio = profile['real_estate_value'] / max(profile['loan'], 1.0)
+    flagged = leverage > exposure_limit or collateral_ratio < 1.25
+    return {
+        'client': profile['id'],
+        'leverage': round(leverage, 2),
+        'collateral_ratio': round(collateral_ratio, 2),
+        'audit_review_required': flagged
+    }
+// Shree Ambaji Traders — Customer Account & Bank Statement Tie-Out
+export function matchBankEntries(bankRows, customerLedger) {
+  const unmatched = [];
+  for (const row of bankRows) {
+    const match = customerLedger.find((c) => c.ref === row.ref && c.amount === row.amount);
+    if (!match) unmatched.push({ ref: row.ref, amount: row.amount, note: 'Investigate' });
+  }
+  return { totalChecked: bankRows.length, discrepancies: unmatched };
+}
+# University of Hull — MSc Accounting & Finance (Expected Oct 2027)
+MODULES = [
+    'Corporate Financial Management',
+    'Accounting, Organisations and Control',
+    'Financial Decision Making',
+    'Financial Markets and Financial Technologies',
+    'Issues in Accounting and Accountability',
+    'Public Sector Finance',
+    'Taxation and Accounting',
+]
+ROLE = 'Course Representative (Volunteer)'
+AVAILABILITY = {'term_time_hours': 20, 'holidays': 'full_time', 'location': 'Hull HU6 7EL'}

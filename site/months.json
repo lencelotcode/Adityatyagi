@@ -1,0 +1,173 @@
+{
+ "from": "2026-01-01",
+ "to": "2026-11-27",
+ "fetchedAt": "2026-11-27T17:07:00.000Z",
+ "scope": "2026 finance, academic & work activity",
+ "months": [
+  {
+   "month": "2026-01",
+   "top": [
+    {
+     "repo": "xero-invoicing",
+     "owner": "adityatyagi",
+     "commits": 18
+    },
+    {
+     "repo": "excel-models",
+     "owner": "adityatyagi",
+     "commits": 9
+    }
+   ]
+  },
+  {
+   "month": "2026-02",
+   "top": [
+    {
+     "repo": "bank-reconciliation",
+     "owner": "adityatyagi",
+     "commits": 14
+    },
+    {
+     "repo": "zoho-payroll",
+     "owner": "adityatyagi",
+     "commits": 8
+    }
+   ]
+  },
+  {
+   "month": "2026-03",
+   "top": [
+    {
+     "repo": "financial-reporting",
+     "owner": "adityatyagi",
+     "commits": 16
+    },
+    {
+     "repo": "xero-invoicing",
+     "owner": "adityatyagi",
+     "commits": 11
+    }
+   ]
+  },
+  {
+   "month": "2026-04",
+   "top": [
+    {
+     "repo": "msc-prep",
+     "owner": "adityatyagi",
+     "commits": 20
+    },
+    {
+     "repo": "taxation-study",
+     "owner": "adityatyagi",
+     "commits": 10
+    }
+   ]
+  },
+  {
+   "month": "2026-05",
+   "top": [
+    {
+     "repo": "corporate-finance",
+     "owner": "adityatyagi",
+     "commits": 17
+    },
+    {
+     "repo": "excel-models",
+     "owner": "adityatyagi",
+     "commits": 12
+    }
+   ]
+  },
+  {
+   "month": "2026-06",
+   "top": [
+    {
+     "repo": "ledger-audit",
+     "owner": "adityatyagi",
+     "commits": 15
+    },
+    {
+     "repo": "financial-markets",
+     "owner": "adityatyagi",
+     "commits": 9
+    }
+   ]
+  },
+  {
+   "month": "2026-07",
+   "top": [
+    {
+     "repo": "fintech-modules",
+     "owner": "adityatyagi",
+     "commits": 19
+    },
+    {
+     "repo": "uk-relocation",
+     "owner": "adityatyagi",
+     "commits": 8
+    }
+   ]
+  },
+  {
+   "month": "2026-08",
+   "top": [
+    {
+     "repo": "hull-onboarding",
+     "owner": "adityatyagi",
+     "commits": 22
+    },
+    {
+     "repo": "public-finance",
+     "owner": "adityatyagi",
+     "commits": 11
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "top": [
+    {
+     "repo": "msc-hull",
+     "owner": "adityatyagi",
+     "commits": 24
+    },
+    {
+     "repo": "accountability",
+     "owner": "adityatyagi",
+     "commits": 14
+    }
+   ]
+  },
+  {
+   "month": "2026-10",
+   "top": [
+    {
+     "repo": "msc-hull",
+     "owner": "adityatyagi",
+     "commits": 26
+    },
+    {
+     "repo": "cranswick-hull",
+     "owner": "adityatyagi",
+     "commits": 18
+    }
+   ]
+  },
+  {
+   "month": "2026-11",
+   "top": [
+    {
+     "repo": "goldman-audit",
+     "owner": "adityatyagi",
+     "commits": 21
+    },
+    {
+     "repo": "course-rep",
+     "owner": "adityatyagi",
+     "commits": 15
+    }
+   ]
+  }
+ ]
+}

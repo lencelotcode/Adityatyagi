@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+  <rect width="800" height="460" rx="10" fill="#0b1015"/>
+  <rect x="1" y="1" width="798" height="458" rx="9" fill="none" stroke="#1e2a36" stroke-width="2"/>
+  <rect width="800" height="38" rx="10" fill="#111820"/>
+  <circle cx="24" cy="19" r="5" fill="#ff5f56"/>
+  <circle cx="42" cy="19" r="5" fill="#ffbd2e"/>
+  <circle cx="60" cy="19" r="5" fill="#27c93f"/>
+  <text x="400" y="23" text-anchor="middle" fill="#6f8296" font-family="monospace" font-size="12">goldman-sachs-forage — Internal Audit &amp; Risk (Nov 2026)</text>
+  <rect x="28" y="60" width="248" height="370" rx="6" fill="#0f151c" stroke="#1e2a36"/>
+  <text x="44" y="88" fill="#4cc9f0" font-family="monospace" font-size="13">AUDIT MODULES</text>
+  <text x="44" y="122" fill="#6ee7b7" font-family="monospace" font-size="12">● Internal Audit Basics</text>
+  <text x="44" y="152" fill="#6ee7b7" font-family="monospace" font-size="12">● Global Markets Risk</text>
+  <text x="44" y="182" fill="#6ee7b7" font-family="monospace" font-size="12">● Client Profile Review</text>
+  <text x="44" y="212" fill="#6ee7b7" font-family="monospace" font-size="12">● Real Estate Exposure</text>
+  <text x="44" y="264" fill="#ffa94d" font-family="monospace" font-size="11">PROGRAMME: FORAGE</text>
+  <text x="44" y="286" fill="#a9d6e5" font-family="monospace" font-size="11">ISSUER: GOLDMAN SACHS</text>
+  <text x="44" y="308" fill="#a9d6e5" font-family="monospace" font-size="11">COMPLETED: NOV 2026</text>
+  <rect x="294" y="60" width="478" height="370" rx="6" fill="#0f151c" stroke="#1e2a36"/>
+  <text x="314" y="90" fill="#9fb4ff" font-family="monospace" font-size="13">RISK &amp; CONTROL EVALUATION LOG</text>
+  <line x1="314" y1="104" x2="752" y2="104" stroke="#1e2a36"/>
+  <text x="314" y="136" fill="#d9e4ee" font-family="monospace" font-size="12">[task-01] Foundations of internal audit &amp; control testing</text>
+  <text x="314" y="168" fill="#a9d6e5" font-family="monospace" font-size="12">[task-02] Risk assessment in global banking &amp; markets</text>
+  <text x="314" y="200" fill="#d9e4ee" font-family="monospace" font-size="12">[task-03] Client risk profiling &amp; real estate asset check</text>
+  <text x="314" y="232" fill="#ffa94d" font-family="monospace" font-size="12">[method]  Applied reconciliation &amp; evidence-checking rigour</text>
+  <rect x="314" y="274" width="438" height="120" rx="4" fill="#0b1015" stroke="#1e2a36"/>
+  <text x="332" y="304" fill="#4cc9f0" font-family="monospace" font-size="12">KEY TAKEAWAYS</text>
+  <text x="332" y="332" fill="#6ee7b7" font-family="monospace" font-size="12">✓ Structured audit trail verification</text>
+  <text x="332" y="356" fill="#6ee7b7" font-family="monospace" font-size="12">✓ Quantitative &amp; qualitative risk scoring</text>
+  <text x="332" y="380" fill="#6ee7b7" font-family="monospace" font-size="12">✓ Governance &amp; exception documentation</text>
+</svg>
